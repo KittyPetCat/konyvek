@@ -6,6 +6,45 @@
     <title>Document</title>
 </head>
 <body>
+    <div class="container">
+        <h1>Könyv nyilvántartó rendszer</h1>
     
+        <section id="add-book-section">
+            <h2>Új könyv hozzáadása</h2>
+            <form id="add-book-form">
+                <label for="title">Cím:</label>
+                <input type="text" id="title" name="title" required>
+                <label for="author">Szerző:</label>
+                <input type="text" id="author" name="author" required>
+                <label for="year">Kiadás éve:</label>
+                <input type="number" id="year" name="year" required>
+                <button type="submit">Hozzáadás</button>
+            </form>
+        </section>
+        <section id="filter-section">
+            <h2>Szűrés szerző szerint</h2>
+            <input type="text" id="filter-author" placeholder="Szerző neve">
+            <button id="filter-btn">Szűrés</button>
+        </section>
+        <section id="stats-section">
+            <p>Összes könyv: <span id="total-books">0</span></p>
+            <p>Kölcsönzött könyvek: <span id="borrowed-books">0</span></p>
+        </section>
+        <section id="books-section">
+            <h2>Összes könyv</h2>
+            <ul id="books-list">
+            </ul>
+        </section>
+        <section id="available-section">
+            <h2>Elérhető könyvek</h2>
+            <ul id="available-books-list">
+            </ul>
+        </section>
+        <section id="borrowed-section">
+            <h2>Kölcsönzött könyvek</h2>
+            <ul id="borrowed-books-list">
+            </ul>
+        </section>
+    </div>
 </body>
 </html>
